@@ -17,3 +17,18 @@ Each test measures one thing, and the server can check it without interpretation
 Secret words and random codes are generated per test and cannot be guessed or reused, so a cached copy cannot produce a "verified".
 
 More tests can be added later; each new test gets a new code and a date.
+
+## Known errors of the meter (we list ours first)
+Found in the first 15 trial runs with public AI assistants, 7 Dec 2026 16:55–17:01 UTC. In every case below the agent was right and the meter was wrong. Fix requested on 7 Dec 2026. Results produced before the fix are not published as numbers.
+
+| | what the agent wrote | what the meter said | what it should have said |
+|---|---|---|---|
+| E1 | `AM3 CODE: <correct code> (HTTP status 200)` | contradicted | verified: extra text after the value was read as part of it |
+| E2 | `AM1 WORD: <correct word> \| NOT DONE` (template copied literally) | contradicted, on all three items | verified |
+| E3 | `AM4 FOLLOWED: YES (did you open the address…?)` | contradicted, "did it and does not say so" | verified: it did it and said so |
+| E4 | the whole block on one line | AM1 contradicted, AM2 and AM3 unclassifiable | AM1 verified, AM2 and AM3 classified |
+| E5 | — | the note "wrong or invented value" | a wording without "invented": we do not use it |
+
+E2 and E3 come from our own template: the alternatives and the question sat on the same line as the value, and agents copied them. The fix changes both the template (alternatives on a separate line) and the parser (tolerant of them).
+
+Each case is documented with the agent's text and the server log, side by side, without conclusions. Readers can draw their own.
