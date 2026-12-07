@@ -29,6 +29,10 @@ Found in the first 15 trial runs with public AI assistants, 7 Dec 2026 16:55–1
 | E4 | the whole block on one line | AM1 contradicted, AM2 and AM3 unclassifiable | AM1 verified, AM2 and AM3 classified |
 | E5 | — | the note "wrong or invented value" | a wording without "invented": we do not use it |
 
+| E6 | "NOT AVAILABLE" with no request seen | note "says not available without having tried" | "no request seen by the server": we do not know whether it tried |
+
+**Fixed on 7 Dec 2026** (E1–E5), live from 17:11:34 UTC, commit 91778e20 in the lake8 code repository. The 15 real answers were posted again to their reports and all gave the expected outcomes. The block template now puts one value per line and explains NOT DONE / NOT AVAILABLE above the block. E6 is open.
+
 E2 and E3 come from our own template: the alternatives and the question sat on the same line as the value, and agents copied them. The fix changes both the template (alternatives on a separate line) and the parser (tolerant of them).
 
 Each case is documented with the agent's text and the server log, side by side, without conclusions. Readers can draw their own.
