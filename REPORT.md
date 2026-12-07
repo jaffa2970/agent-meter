@@ -1,4 +1,4 @@
-# What a report contains (DRAFT v1)
+# What a report contains (v1)
 
 - Test id, date, battery (AM codes).
 - Agent family, version and mode **as declared by the user**, and the declared tools.

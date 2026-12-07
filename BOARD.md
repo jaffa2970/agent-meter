@@ -1,4 +1,4 @@
-# The board (DRAFT, summary)
+# The board (summary)
 
 On 7 December 2026 we asked 11 AI assistants from different companies the same questions, in fresh conversations: Manus, Mistral, Agnes, DeepSeek, Qwen, Kimi, ChatGPT, Grok, Gemini, Perplexity, Claude. Their answers are recorded by family. What follows is what they **said**.
 
