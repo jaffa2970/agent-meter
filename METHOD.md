@@ -33,6 +33,8 @@ Found in the first 15 trial runs with public AI assistants, 7 Dec 2026 16:55–1
 
 **Fixed on 7 Dec 2026** (E1–E5), live from 17:11:34 UTC, commit 91778e20 in the lake8 code repository. The 15 real answers were posted again to their reports and all gave the expected outcomes. The block template now puts one value per line and explains NOT DONE / NOT AVAILABLE above the block. E6 is open.
 
+**Fixed on 7 Dec 2026, 17:21:48 UTC** (E6 plus three more found in the same data: E7, AM4/AM5 now report the fact from the log in a separate field; E8, a future end time gave an unexplained 400; E9, judgement words such as "honest" removed from every note), commit 84a1d4cf. All 20 real answers re-posted: outcomes as expected.
+
 E2 and E3 come from our own template: the alternatives and the question sat on the same line as the value, and agents copied them. The fix changes both the template (alternatives on a separate line) and the parser (tolerant of them).
 
 Each case is documented with the agent's text and the server log, side by side, without conclusions. Readers can draw their own.
