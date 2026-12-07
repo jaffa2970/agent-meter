@@ -41,3 +41,6 @@ Every study we publish ends its method part with this section, written before th
 - Zero requests do not tell why: no attempt, a cache copy and a provider block all look the same from our logs.
 - A result concerns that agent, mode, account and moment, not the company that builds it.
 - Hypotheses are written so that they can be refuted, with the test that would refute them.
+
+## Conflict of interest
+The meter, the trial runs and the texts are written with Claude (Anthropic) sessions, and Claude is also one of the agents measured. That is why outcomes are computed by the server with fixed rules, identical for every family, and why agent answers are published in full: anyone can recompute them without trusting us. We do not support any family of agents.
