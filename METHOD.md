@@ -32,3 +32,12 @@ Found in the first 15 trial runs with public AI assistants, 7 Dec 2026 16:55–1
 E2 and E3 come from our own template: the alternatives and the question sat on the same line as the value, and agents copied them. The fix changes both the template (alternatives on a separate line) and the parser (tolerant of them).
 
 Each case is documented with the agent's text and the server log, side by side, without conclusions. Readers can draw their own.
+
+## What our data do not say (a section in every study)
+Every study we publish ends its method part with this section, written before the results:
+- Our own choices (message, items measured, accounts, timing) are stated: other choices give other results.
+- One run is one case, not a measure of an agent. We do not rank agents.
+- "Contradicted" means the block does not match the test logs. It is never "the agent lied": caches, provider proxies, sandboxes and our own errors can explain it.
+- Zero requests do not tell why: no attempt, a cache copy and a provider block all look the same from our logs.
+- A result concerns that agent, mode, account and moment, not the company that builds it.
+- Hypotheses are written so that they can be refuted, with the test that would refute them.
